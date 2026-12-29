@@ -75,6 +75,4 @@ The first command counts two objects in a synthetic image. The second checks eve
 
 [Choose a first issue](https://github.com/Bloodstride-Labs/cookbook/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [Find work across the libraries](https://github.com/Bloodstride-Labs/.github/blob/main/profile/CONTRIBUTOR_GUIDE.md) · [Contribution guide](CONTRIBUTING.md)
 
-Coding agents must read [AGENTS.md](AGENTS.md) before proposing a change.
-
 The [source manifest](sources.json) records the exact source commit and SHA-256 digest for each included file. Each snapshot includes its upstream license. These are worked examples of specific revisions, with no promise that the latest APIs are identical. See the [MIT license](LICENSE) and [Blood runtime notice](recipes/maskstride/site/BLOOD-LICENSE.txt).

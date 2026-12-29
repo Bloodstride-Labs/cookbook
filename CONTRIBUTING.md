@@ -1,8 +1,10 @@
 # Contributing
 
+**Coding agents must read [AGENTS.md](AGENTS.md) before making changes or opening a pull request.**
+
 Start with an [available task](https://github.com/Bloodstride-Labs/cookbook/issues). Share your plan and check for a linked PR. Use small synthetic data. Never include tokens, production logs or customer files.
 
-Run `python check.py` with Python 3.12+ and Node.js 22+. The report tests can also run alone with `node --test test-reports.mjs`. Include the commands and observed results in the [PR template](.github/pull_request_template.md). Follow the [disclosure instructions](AGENTS.md#pull-requests).
+Run `python check.py` with Python 3.12+ and Node.js 22+. The report tests can also run alone with `node --test test-reports.mjs`. Complete the AI disclosure when required. Include the commands and observed results in the [PR template](.github/pull_request_template.md).
 
 ## Update an example
 
