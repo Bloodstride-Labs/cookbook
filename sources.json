@@ -155,15 +155,15 @@
     }
   },
   "spanstride": {
-    "commit": "60698ffa3aa14350cf7ecaa6197dc9abc6746610",
+    "commit": "07487fd2aa52fade181c3e825e1856feb760d4ab",
     "title": "Count downtime without double counting",
     "output": "12 minutes down, 3 minutes clear",
     "sha256": {
       "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
       "examples/first-run.mjs": "7b477819aaf7bfb2b014e32ce77a5ed3a8bfd09c263ac08dfe2ff8a8ef43345a",
       "node.mjs": "49394c0d4848c9d4e86959b18431873feb634baf5d7876e80fff85a64f6971b2",
-      "web/spanstride.mjs": "afeb3c2009174c006b31ebb65131af907881aae45f1b82844cc8030e1d011633",
-      "web/spanstride.wasm": "2ebd2ad703871f00f0eb536dbf4cf897b4df928d6749b6190f4bfad7e85d0524"
+      "web/spanstride.mjs": "5da56a439482f44a895d063ac11f0d2634b592e7657d87e7a6a2cff54026bf0a",
+      "web/spanstride.wasm": "0f5f170811e7caca6139a8d7b30960845e29799aa220580d3bc3165cc0f799d4"
     }
   },
   "textstride": {
