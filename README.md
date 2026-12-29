@@ -25,6 +25,21 @@ East includes a return. West recorded a zero. North had no recorded amount. The 
 
 Try [orders.csv](orders.csv) or supply your own UTF-8 CSV with exactly two columns named `region` and `amount`. Keep amounts blank or use signed 32-bit integers in a single unit such as cents. Region names start with an ASCII letter and allow up to 24 characters including letters, digits, spaces, commas, underscores and hyphens. Trim surrounding spaces. The limits are 1 MiB, 10,000 data rows and 100 groups. Use a new output directory each time. All formats render before writing starts. An I/O failure during export may leave partial output in the new directory.
 
+## Measure downtime across overlapping incidents
+
+Run `node downtime.mjs incidents.json` with Node.js 22+. The [example input](incidents.json) contains four reports from two time zones. Adding their durations gives 45 minutes. After removing overlap, the service was down for **35 minutes** in a one-hour window.
+
+| UTC period | Active reports | Downtime counted |
+| --- | ---: | ---: |
+| 09:05–09:25 | 2 at the peak, from 09:15 to 09:20 | 20 minutes |
+| 09:35–09:50 | 2 at the peak, from 09:40 to 09:45 | 15 minutes |
+
+[Timestride](https://github.com/Bloodstride-Labs/timestride) parses timestamps with explicit offsets. The [recipe](downtime.mjs) uses the window start as zero, sorts and clips each incident, and passes signed 32-bit millisecond offsets to [Spanstride](https://github.com/Bloodstride-Labs/spanstride). A start at the exact end of another outage adds no overlap. Duplicate reports count separately for concurrency but only once for downtime.
+
+The JSON result uses UTC timestamps and integer milliseconds. The element at index k in `millisecondsByConcurrency` gives the time with exactly k active reports. Bin zero is uptime. `peakRanges` includes every tied maximum. With no outages the peak is zero and its range list is empty.
+
+Supply a UTF-8 JSON file up to 1 MiB with one `window` pair and up to 10,000 `intervals` pairs. Each pair must be increasing. Durations and endpoint offsets must fit signed 32-bit milliseconds, even for incidents outside the window. Split longer reports into shorter windows. Run `node --test test-downtime.mjs` for boundary cases.
+
 ## Run one recipe
 
 Use Python 3.12 or newer with Node.js 22 or newer on your path.
@@ -34,7 +49,7 @@ python check.py maskstride
 python check.py
 ~~~
 
-The first command counts two objects in a synthetic image. The second checks every snapshot, runs all examples and tests the report generator. On a system where Python is named python3, use that command instead.
+The first command counts two objects in a synthetic image. The second checks every snapshot, runs all examples and tests both report generators. On a system where Python is named python3, use that command instead.
 
 | Recipe | Expected result | Source project |
 | --- | --- | --- |

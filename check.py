@@ -69,7 +69,7 @@ def main():
     for recipe in ([name] if name else sources):
         check_recipe(recipe, sources[recipe])
     if not name:
-        subprocess.run(["node", "--test", "test-reports.mjs"], cwd=ROOT,
+        subprocess.run(["node", "--test", "test-reports.mjs", "test-downtime.mjs"], cwd=ROOT,
                        timeout=60, check=True)
         check_exports()
 
