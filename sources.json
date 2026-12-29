@@ -1,0 +1,207 @@
+{
+  "bloodframe": {
+    "commit": "8e32004b06e0f000207d4d11bd757347d7939b8f",
+    "title": "Reconcile returns and missing orders",
+    "output": "East 40, West 0, missing 1",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "fab193fa5913c3c98c8d1e3c11037bf1987a85b7f0fb53f6629656bff5d49113",
+      "tools/analyze.mjs": "7398cb85c12ee6195c71b0f076d3b20628eecf0a2b4428f20496e410207c5043",
+      "web/bloodframe.mjs": "028b9c0df60c9faddfe0db1b08e8feec0d82f8eefe72ff7da852afe812eae272",
+      "web/bloodframe.wasm": "fcebddd6b878868c5d6709efbe98e8298c1e86f21bfc0a01b240584b99b6727a"
+    }
+  },
+  "csvstride": {
+    "commit": "cc485205b0cfdac2e44dbb04923be69cec92061a",
+    "title": "Read a quoted shipping manifest",
+    "output": "0007 to Paris, TX",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "5e17f5f9b91734f882c4e474a964104a3ac0e0c0900154d0f2be0e14006d96f0",
+      "node.mjs": "d7edf13e5100dcdda542f53ee131cfbd7e45ddfc9bc8611c7c47f313010aad50",
+      "web/csvstride.mjs": "b05baa2a2568304658be3f32b4361c1b0930a0859a7884d0167e15613f3c1cf1",
+      "web/csvstride.wasm": "616dd37cf004d8c49ebbe99ff3db21d696f73f8c6b61597b250489640c5157ff"
+    }
+  },
+  "docstride": {
+    "commit": "f4dfb8c94a651aa005bdceafc2e368a8ef71f32e",
+    "title": "Create a DOCX file in memory",
+    "output": "DOCX ready",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "1d03f3873cd4b64a63c200a4aac4ca71751972156f6011b61b579ee8b39eddf9",
+      "node.mjs": "232ab920fb69f6151de767ba4c3144e091062d52d09300510156518b4a44220a",
+      "web/docstride.mjs": "ef5cff6c51c3a8d0305e4d05d48a0217645fdea21a2b9dc52858ccb5a1d81cd0",
+      "web/docstride.wasm": "93297eb81a69a54d17da980d812c00357543689b6659beaad20d9eda913bdbd3"
+    }
+  },
+  "forgestride": {
+    "commit": "7f9ea62d4263c7d9d66a616842fc4fe73501cefb",
+    "title": "List unclaimed issues offline",
+    "output": "Available issue 17",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "a4c5515f9a88a9bf1137a53935ec130b87d2e44d51485f2d03d0db169e5d0e1a",
+      "web/forgestride.mjs": "073aa3a208322c6fb6b9006fced7ba6cffe7482e5116505f25e96bfa0224c711",
+      "web/forgestride.wasm": "e0d0f75a1980d4b2661f4b8060139757ab178ce20186499bfc1fd049c8a49800"
+    }
+  },
+  "framegate": {
+    "commit": "55a1d9ecf7e9002a7126bd2b68ad47a36095fcad",
+    "title": "Find motion inside a doorway",
+    "output": "1 changed pixel at (2, 1)",
+    "sha256": {
+      "LICENSE": "db4c8bf5ef09977b9a5ae40b62ca2a0ff564f24544b2c054706d6143e7e6491a",
+      "examples/first-run.mjs": "69a69feea21b4c0313ae9c04bc48aeef9643f3793392f32b612ac991494ed091",
+      "site/framegate.mjs": "1b72e6b56315553159ed6111472ff62c82b352e523d77f7259b36c91acb50291",
+      "site/framegate.wasm": "8b376a690ecd40d0bdb67ce67dbae42e84ff0d2080fcf3e2a30a630a51286ff3"
+    }
+  },
+  "jsonstride": {
+    "commit": "6e1a6e388dfecba8f5375de07b7641ad30e801e9",
+    "title": "Read an exact invoice ID",
+    "output": "9007199254740993",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "0047966d19676f5ebd45ee706b1040d5768c0dfd25bd6823aa6acacfb0770cbe",
+      "node.mjs": "f583c0f4415fd4d46ae504b7767d7489d672f285d8b6c8c80ce23f36fb349a64",
+      "web/jsonstride.mjs": "600da443f2f1fd9437fb718f1847fd5de37995e74e8a992bf6f9b6ea20e43adc",
+      "web/jsonstride.wasm": "f65af8d7fae808f4d057ccc5125e02603009183e79a2054586793ed1534e8460"
+    }
+  },
+  "maskstride": {
+    "commit": "7d227461f3cb3011b612285ead995bac0b6c5218",
+    "title": "Count bright objects in a tiny image",
+    "output": "2 objects, 8 pixels",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "b2f3855849678ffdfd28e7ee35f7e1b0524bf0a187dcbe4bc8d1133d831209c0",
+      "tools/objects.mjs": "30906bee0eb88507129439f872c5bac50b5287139c8b78b1aa46b4621ecc4c73",
+      "site/vision.mjs": "8757a16306b9cbf90985e1c0ea1f252e19aeba27712dbb8392a1b319be7a9eda",
+      "site/maskstride.wasm": "c6d18c6f611fdfdc3be4bea4fd4f28a55bc5f78a25f7a8c81785c4508126f848",
+      "site/BLOOD-LICENSE.txt": "b1fe69afe2f6fe0884efc8936dab69bbdf3a319b3828a965ee1304fbd6a60021"
+    }
+  },
+  "mathstride": {
+    "commit": "005a442bf76b5cfc5462759de2c88e5646fc50fa",
+    "title": "Check a forecast against a baseline",
+    "output": "MAE 0.67, worst row 0",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "c7cc23aec6ba7acfd71cd0c34e253afc85f7b9bc2cb24fc897f33b484424b241",
+      "tools/analyze.mjs": "bafc54ef4ad8064d8ceaeadf69ee5267163fed82b52bbc4d17e7adcbfab6648c",
+      "web/workbench/bridge.mjs": "8a71b3b451eded2b9019d90406493c7e61a8248fa0512c4e7ccd405b76169161",
+      "web/mathstride.mjs": "f1574b423adc1143c227e0290529ee738f7c04fcbdb76121072a487a409ce0b6",
+      "web/mathstride.wasm": "e9cea85823d616a81936bf385f4cafc182e5aedff4eb381ecd696f2c65be8f39"
+    }
+  },
+  "pagestride": {
+    "commit": "5934cedf990ed7dd95355c8d4cd99f89101e4f5b",
+    "title": "Create a PDF file in memory",
+    "output": "PDF ready",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "19e718c0fb7ed8b9b756a7f3a6bcaf7b27ef3c221b935e20900da0872e1bdfc2",
+      "node.mjs": "c01a8ed5bdc24b9910d916372e844ff71d3945c2b7fc369eda9d0ac740a1c6f2",
+      "web/pagestride.mjs": "75689490ad77f0f0ddf4ff7d897995ac72f842c899c9e1aa9a19afbb1502c687",
+      "web/pagestride.wasm": "bc1cbc457b73bd988058de395af53caefb46a108be2294ce84ebb39df70eba52"
+    }
+  },
+  "peakstride": {
+    "commit": "b23db5bc7260275c7ab84ecaed49fecf7e002d5d",
+    "title": "Find clipped audio in a partial block",
+    "output": "Clipped blocks 0, 2",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "426748959c2a5afbdac875dbe9839875f0433fede30e024c35b7aae807fb8232",
+      "node.mjs": "f227b08f0b47a8a57d2933fc7a383a9e1db70d28da5bb81b8787c35b2c8855ed",
+      "web/peakstride.mjs": "1981528fc6745c77a8443d4c7d5f95a81224103a65f7f8c68c9ebc343610d706",
+      "web/peakstride.wasm": "19c5de6ed5fbb1a3aac97ab2822bb84a0364279c848e29cd2626343009057a54"
+    }
+  },
+  "pulse-asgi": {
+    "commit": "4bb4f50e9866485b0ff2548507c45951381320d2",
+    "title": "Check the latency budget for a batch",
+    "output": "Slow window starts at line 3",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first_run.py": "18064e64cfa4bda0d88204d8b74de34653de7d5436f888caf42f3d9bdf29d631",
+      "pulse_asgi/__init__.py": "6d27c316eabcb6cdb28d1cb7115e9465b8f6387644156ce3cc607bff965a432b",
+      "pulse_asgi/access_report.py": "a3fcc83d40ad92e02f62be094c745dc0622ef3cff45244c731ae9d5f78e84629"
+    }
+  },
+  "runmask": {
+    "commit": "2e33d52ec17c6283d8e598f93a0b80ced3df7ba0",
+    "title": "Place a cropped detection on a canvas",
+    "output": "3 foreground pixels",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "f1682ca065d85cddb69a6340246689aa7bb69e0b775e408a03474a93703a3802",
+      "node.mjs": "13718838518998f6858d12f50320769f6b2b0052370838195a2c4e0259ae709a",
+      "web/runmask.mjs": "b0c2f0111aa066f82bd043ee4d3416eeded75456a8965db496a038d885502a50",
+      "web/runmask.wasm": "dac87c4bf7a57409a2a290848976707899d06bd4bdcae86659e01ebca717b958"
+    }
+  },
+  "sheetstride": {
+    "commit": "2cba812b1b2a6b4fb3196859c4a7cd61f27eccc0",
+    "title": "Create a XLSX file in memory",
+    "output": "XLSX ready",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "e5f383600697e9497302d76e75d791957705f6f16cdfcb367071ad56ef70721e",
+      "node.mjs": "6f14b843ef10784649f7c21c52a011d8e26462bd2d2efc3066b1bda8c4fae9f6",
+      "web/sheetstride.mjs": "0967f8ac50c81646b7b6db22b1c77cdf00a49f0806b14b34d5f6296fb763cce4",
+      "web/sheetstride.wasm": "c7d22f9dd89e38c245b9d2ccd0a1c510d46766fdb91d3fe5edbd7f5821d531de"
+    }
+  },
+  "spanstride": {
+    "commit": "60698ffa3aa14350cf7ecaa6197dc9abc6746610",
+    "title": "Count downtime without double counting",
+    "output": "12 minutes down, 3 minutes clear",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "7b477819aaf7bfb2b014e32ce77a5ed3a8bfd09c263ac08dfe2ff8a8ef43345a",
+      "node.mjs": "49394c0d4848c9d4e86959b18431873feb634baf5d7876e80fff85a64f6971b2",
+      "web/spanstride.mjs": "afeb3c2009174c006b31ebb65131af907881aae45f1b82844cc8030e1d011633",
+      "web/spanstride.wasm": "2ebd2ad703871f00f0eb536dbf4cf897b4df928d6749b6190f4bfad7e85d0524"
+    }
+  },
+  "textstride": {
+    "commit": "cafee8365b29a8a0ec1ce2d740ce8c206c19e0c6",
+    "title": "Flag ambiguous product names",
+    "output": "Review bat or cot",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "32a4281a05e04aa390ed8a7db23a06a061723bae54f390ff2bc45f2218ed90b7",
+      "node.mjs": "0812d6a6eff9f4e023da57b5e3f81b6880849883c32124a0d77e88bdab347a74",
+      "web/textstride.mjs": "3b84f86c36c664c81258cbfc009373afc5411d4d3e524bde10cf4d6d4489dcfc",
+      "web/textstride.wasm": "0ca71e3389cdc0a5bb488cfeed8e3f42326d514abb00a007df990b17bc16fe0d"
+    }
+  },
+  "timestride": {
+    "commit": "51c579740baf4fb91c31914e502a861222489e4e",
+    "title": "Measure an incident across a clock change",
+    "output": "60 minutes elapsed",
+    "sha256": {
+      "LICENSE": "e7b4845a736144410a9d5c290d179549eef9f2f49b6d88a9ac00204a4232776c",
+      "examples/first-run.mjs": "e51c9fe90b99873b95ef5bfa89c14124e2ace4d30b5c7535d8c8f942885198f9",
+      "node.mjs": "e392b321c992d179e86588964170091fdc9aebf6a87f163400a45238beefc97c",
+      "web/timestride.mjs": "894d27f83e77b7a060c427a32014a2639a14f29dfc25d592736a48a26df0890d",
+      "web/timestride.wasm": "1966280b6bf11e22da4118357145a2b342b3198a9dff9459ba6b045cc9badf90"
+    }
+  },
+  "windowjoin": {
+    "commit": "23a01e24b1e8523cc96fa87dc735cbf02529bbb9",
+    "title": "Attach a recent quote to each trade",
+    "output": "101, missing, 0",
+    "sha256": {
+      "LICENSE": "cfb2187d1778836055fa1c0d201b41a9085bf778ec20303d91cbcb228946f206",
+      "examples/first-run.mjs": "d1c472e0156a8b1ea6477dac6e67c944bc8c7f6a4bf35096cffc433099e9aabd",
+      "node.mjs": "fde707f2054c360f95a0f2261679922d966210b5dff47c5a21a0d7f9f57daa5e",
+      "tools/join.mjs": "0cb47833be5237cfaf0530ba773656ebb2e43a765f602c3c8d7a85487a1c54bc",
+      "site/windowjoin.wasm": "e255d83bdd4f8379eb8eda702e6166b462c4e97398300a711f5e97bc915dbbb8",
+      "site/kernel.mjs": "3a1cdf5609d7be4429f06f9c4f595af8b194ce3d831a7cc11d0fc8a100536b0f",
+      "site/workbench/bridge.mjs": "7ff868729a778f351f2e7d4cbe8c6c56ad9e1b30407dd6a362bec6e61b82fdb3"
+    }
+  }
+}

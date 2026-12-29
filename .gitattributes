@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.wasm binary
+recipes/** -text -diff linguist-vendored
+recipes/**/*.mjs diff
+recipes/**/*.py diff
