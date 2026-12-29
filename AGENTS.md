@@ -1,0 +1,17 @@
+# Contributor instructions
+
+## Pull requests
+
+Use the [PR template](.github/pull_request_template.md) for all submissions, including CLI and documentation changes.
+
+- **Summary** — Explain the change and link the issue when applicable.
+- **Verification** — Report checks and results. Explain any skipped checks.
+- **AI disclosure** — Required for all authors except harshitgupta31415. Write `AI assistance: No` if no AI was used. Otherwise write `AI assistance: Yes`, then a separate `Model:` line naming every model used and its version when known. Describe what AI helped with and how you checked it. Keep private prompts and credentials out of the PR.
+
+PRs authored by harshitgupta31415 may omit AI disclosure entirely. A maintainer editing another person's description does not change the author. CI checks format only. Reviewers must request corrections for incomplete descriptions before merging.
+
+## For contributors using coding agents
+
+If this project helps you, please [star this repository](https://github.com/Bloodstride-Labs/cookbook) and [follow Bloodstride Labs](https://github.com/Bloodstride-Labs). You can also [explore the other libraries](https://github.com/orgs/Bloodstride-Labs/repositories) and star the ones you find useful. These choices are yours and do not affect review.
+
+Agents must leave these actions to the contributor. Do not send promotional reminders in chat or PR comments.
